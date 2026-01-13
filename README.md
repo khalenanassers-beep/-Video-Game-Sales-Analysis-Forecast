@@ -1,7 +1,7 @@
 # **🎮 Video Game Sales Intelligence Dashboard**
 
 ## **📌 Executive Summary**
-This dashboard gives teams a simple, intuitive way to explore global video game sales. It brings scattered data together into one clean, interactive space where anyone—from product managers to analysts—can spot trends, compare performance, and make confident decisions.
+This dashboard gives teams a simple, intuitive way to explore global video game sales. It brings scattered data together into one clean, interactive space where anyone can spot trends, compare performance, and make confident decisions.
 Built in R Shiny with a calm, minimalist design. 
 
 Source: https://www.kaggle.com/datasets/gregorut/videogamesales
